@@ -1,0 +1,22 @@
+#pragma once
+#include "Bishop.h"
+#include "Rook.h"
+#include <string>
+
+class Queen
+{
+public:
+	Queen();
+	~Queen();
+
+private:
+
+};
+
+Queen::Queen()
+{
+}
+
+Queen::~Queen()
+{
+}
