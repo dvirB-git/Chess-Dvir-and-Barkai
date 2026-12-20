@@ -2,7 +2,7 @@
 #include "Piece.h"
 #include <string>
 
-class Pawn : private Piece
+class Pawn : public Piece
 {
 private: 
 	bool firstMove = ;

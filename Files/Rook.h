@@ -2,7 +2,7 @@
 #include "Piece.h"
 #include <string>
 
-class Rook
+class Rook : public Piece
 {
 public:
 	Rook();

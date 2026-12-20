@@ -3,7 +3,7 @@
 #include "Rook.h"
 #include <string>
 
-class Queen
+class Queen : public Rook : public Bishop
 {
 public:
 	Queen();

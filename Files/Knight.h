@@ -2,7 +2,7 @@
 #include "Piece.h"
 #include <string>
 
-class Knight : private Piece
+class Knight : public Piece
 {
 public:
 	Knight();
