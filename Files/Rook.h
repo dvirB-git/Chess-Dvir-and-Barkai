@@ -7,15 +7,9 @@ class Rook : public Piece
 public:
 	Rook();
 	~Rook();
-	bool isFirstMove();
+	bool isFirstMove() const;
+	std::string isVaildMove(std::string move, Piece* board[][]) override;
 private:
 	bool firstMove;
 };
 
-Rook::Rook()
-{
-}
-
-Rook::~Rook()
-{
-}

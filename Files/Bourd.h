@@ -3,13 +3,13 @@
 #include <string>
 class Board
 {
-privet:
+privete:
 	Piece board[][] = ;
 	int getColumn(char letter);
 	int isValidMove(std::string move);
-	~Board()
 
 public:
 	Board(std::string startPos);
 	int move(std::string move, bool& whiteTurn);
+	~Board()
 };

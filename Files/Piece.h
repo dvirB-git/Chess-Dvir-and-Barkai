@@ -9,13 +9,8 @@ protected:
 public:
 	Piece(std::string type);
 	virtual std::string getType() const;
-	virtual int isVaildMove(std::string move, Piece board[][]) = 0;
+	virtual std::string isVaildMove(std::string move, Piece board[][]) = 0;
 };
 
-Piece::Piece()
-{
-}
 
-Piece::~Piece()
-{
-}
+
