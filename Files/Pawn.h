@@ -5,7 +5,7 @@
 class Pawn : public Piece
 {
 private: 
-	bool firstMove = ;
+	bool firstMove;
 public:
 	~Pawn();
 	Pawn();

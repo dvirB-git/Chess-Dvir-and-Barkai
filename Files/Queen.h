@@ -3,7 +3,7 @@
 #include "Rook.h"
 #include <string>
 
-class Queen : public Rook : public Bishop
+class Queen
 {
 public:
 	Queen();
@@ -12,11 +12,3 @@ public:
 private:
 
 };
-
-Queen::Queen()
-{
-}
-
-Queen::~Queen()
-{
-}

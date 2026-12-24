@@ -1,21 +1,17 @@
 #pragma once
-#include <iostrem>
+#include <iostream>
 #include <string>
+#include <array>
+#include "Board.h"
+const int board_size = 8;
 class Piece
 {
 protected:
-	std::string type =;
-	virtual ~Piece();
+	char type;
+
 public:
 	Piece(std::string type);
+	virtual ~Piece();
 	virtual std::string getType() const;
-	virtual int isVaildMove(std::string move, Piece board[][]) = 0;
+	virtual int isValidMove(std::string move, const Board& board) const = 0;
 };
-
-Piece::Piece()
-{
-}
-
-Piece::~Piece()
-{
-}
