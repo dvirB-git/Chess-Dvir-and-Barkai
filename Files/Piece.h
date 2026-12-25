@@ -7,11 +7,16 @@ const int board_size = 8;
 class Piece
 {
 protected:
-	char type;
+	char _type;
 
 public:
-	Piece(std::string type);
+	Piece(char type);
 	virtual ~Piece();
 	virtual std::string getType() const;
-	virtual int isValidMove(std::string move, const Board& board) const = 0;
+	virtual std::string isVaildMove(std::string move, Board board) = 0;
 };
+
+Piece::Piece(char type)
+{
+	_type = type;
+}
