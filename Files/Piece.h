@@ -14,6 +14,7 @@ public:
 	virtual ~Piece();
 	virtual std::string getType() const;
 	virtual std::string isVaildMove(std::string move, Board board) = 0;
+	virtual std::string array(const std::string& move) const; // check the borders of the board and if the dst and the src is the same and make arrey
 };
 
 Piece::Piece(char type)

@@ -13,4 +13,5 @@ public:
 	~King();
 	bool isCheck();
 	bool isFirstMove();
+	std::string isVaildMove(std::string move, Board board)
 };

@@ -12,28 +12,15 @@ Bishop::~Bishop()
 
 std::string Bishop::isVaildMove(std::string move, Piece* board[][8])
 {
-	if (move.length() != 4)
+	std::string res = array(move);
+	if (res.length() == 1)
 	{
-		return "5";
+		return res;
 	}
-	std::string src = move.substr(0, 2);
-	std::string dst = move.substr(2, 2);
-
-	int srcCol = src[0] - 'a';
-	int srcRow = src[1] - '1';
-	int dstCol = dst[0] - 'a';
-	int dstRow = dst[1] - '1';
-	//גבולות הלוח אינדיקסים לא חוקיים
-	if (srcCol < 0 || srcCol > 7 || srcRow < 0 || srcRow > 7 || dstCol < 0 || dstCol > 7 || dstRow < 0 || dstRow > 7)
-	{
-		return "5";
-	}
-
-	//משבצת המקור והיעד שוות
-	if (srcCol == dstCol && srcRow == dstRow)
-	{
-		return "7";
-	}
+	int srcCol = res[0];
+	int srcRow = res[1];
+	int dstCol = res[2];
+	int dstRow = res[3];
 	//תזוזה לא חוקית של הכלי
 	if (std::abs(dstRow - srcRow) != std::abs(dstCol - srcCol))
 	{
