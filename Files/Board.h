@@ -6,9 +6,10 @@ class Board
 public:
 	~Board();
 	Board(std::string startPos);
-	int move(std::string move, bool& whiteTurn);
-	std::array<std::array<Piece, board_size>, board_size> getBoard();
+	std::string move(std::string move, bool& whiteTurn);
+	std::array<std::array<Piece*, board_size>, board_size> getBoard() const;
 private:
-	std::array<std::array<Piece*, board_size>, board_size> board;
+	std::array<std::array<Piece*, board_size>, board_size> _board;
 	int getColumn(char letter);
+	void newPiece(char type, int column, int row);
 };

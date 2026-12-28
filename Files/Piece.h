@@ -12,11 +12,7 @@ protected:
 public:
 	Piece(char type);
 	virtual ~Piece();
-	virtual std::string getType() const;
+	char getType() const;
 	virtual std::string isVaildMove(std::string move, Board board) = 0;
 };
 
-Piece::Piece(char type)
-{
-	_type = type;
-}

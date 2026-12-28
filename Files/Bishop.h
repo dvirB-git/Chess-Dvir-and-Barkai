@@ -5,7 +5,7 @@
 class Bishop : public Piece
 {
 public:
-	Bishop();
+	Bishop(char type);
 	~Bishop();
-	std::string isVaildMove(std::string move, Board board) override;
+	std::string isVaildMove(std::string move, Board board);
 };

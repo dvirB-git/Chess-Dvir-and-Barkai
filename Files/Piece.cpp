@@ -1,14 +1,14 @@
 #include "Piece.h"
 
-Piece::Piece(std::string type)
+Piece::Piece(char type)
 {
-	this->type = type;
+	_type = type;
 }
 Piece::~Piece()
 {
 }
 
-std::string Piece::getType() const
+char Piece::getType() const
 {
-	return this->type;
+	return _type;
 }
