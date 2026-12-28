@@ -28,17 +28,18 @@ king::std::string isVaildMove(std::string move, Board board)
 	{
 		return "6";
 	}
-
-
+	return isCheck();
 }
 
-
+//need to use the board for this and I didnt build the board so I dont know how to do this 
 king::bool isCheck()
 {
+
+
 
 }
 
 king::bool isFirstMove()
 {
-
+	return this->firstMove;
 }

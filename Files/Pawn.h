@@ -10,4 +10,5 @@ public:
 	~Pawn();
 	Pawn();
 	bool isFirstMove();
+	std::string isVaildMove(std::string move, Board board);
 };
