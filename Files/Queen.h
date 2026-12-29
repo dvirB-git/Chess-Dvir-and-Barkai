@@ -2,9 +2,10 @@
 #include "Piece.h"
 #include <string>
 
-class Queen
+class Queen : public Piece
 {
 public:
-	Queen();
+	Queen(char type);
 	~Queen();
+	std::string isVaildMove(std::string move, Board board);
 };

@@ -5,15 +5,10 @@
 class Rook : public Piece
 {
 public:
-	Rook();
+	Rook(char type);
 	~Rook();
-<<<<<<< HEAD
-};
-=======
-	bool isFirstMove() const;
-	std::string isVaildMove(std::string move, Piece* board[][]) override;
+	//bool isFirstMove() const;
+	std::string isVaildMove(std::string move, Board gameBoard) override;
 private:
-	bool firstMove;
+	//bool _firstMove;
 };
-
->>>>>>> e6b20d5afedee74e16710ff294ca7a3e9f4d3b7b

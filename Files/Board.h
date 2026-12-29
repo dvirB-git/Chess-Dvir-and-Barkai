@@ -12,4 +12,9 @@ private:
 	std::array<std::array<Piece*, board_size>, board_size> _board;
 	int getColumn(char letter);
 	void newPiece(char type, int column, int row);
+	std::string isInCheck(bool whiteKing, int kingRow, int kingCol) const;
+	int _whiteKingCol;
+	int _whiteKingRow;
+	int _blackKingCol;
+	int _blackKingRow;
 };

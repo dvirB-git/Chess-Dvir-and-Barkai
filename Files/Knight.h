@@ -5,6 +5,7 @@
 class Knight : public Piece
 {
 public:
-	Knight();
+	Knight(char type);
 	~Knight();
+	bool isValidMove(std::string move, Board gameBoard);
 };

@@ -7,7 +7,7 @@ const int board_size = 8;
 class Piece
 {
 protected:
-	char _type;
+	std::string _type;
 
 public:
 	Piece(char type);

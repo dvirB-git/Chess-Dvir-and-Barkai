@@ -6,6 +6,7 @@ King::~King()
 {
 
 }
+
 std::string isVaildMove(std::string move, Board board)
 {
 	std::string res = Piece::array(move);
@@ -25,17 +26,10 @@ std::string isVaildMove(std::string move, Board board)
 	{
 		return "6";
 	}
-
-
 }
 
 
-bool isCheck()
+bool King::isFirstMove() const
 {
-
+	return _firstMove;
 }
-
-//bool isFirstMove()
-//{
-//
-//}

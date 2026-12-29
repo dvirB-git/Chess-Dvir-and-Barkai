@@ -8,6 +8,7 @@ private:
 	bool firstMove;
 public:
 	~Pawn();
-	Pawn();
+	Pawn(char type);
 	bool isFirstMove();
+	std::string isVaildMove(std::string move, Board board);
 };

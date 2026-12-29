@@ -1,22 +1,16 @@
 #include "Rook.h"
-#include "Bourd.h"
+#include "Board.h"
 #include <string>
-Rook::Rook() : Piece("Rook"), firstMove(true)
-{
-	
-}
+Rook::Rook(char type) : Piece(type) {}
 
 Rook::~Rook()
 {
 }
 
-bool Rook::isFirstMove() const
-{
-	return this->firstMove;
-}
 
-std::string Rook::isVaildMove(std::string move, Piece* board[][8])
+std::string Rook::isVaildMove(std::string move, Board gameBoard)
 {
+	std::array<std::array<Piece*, board_size>, board_size> board = gameBoard.getBoard();
 	std::string res = array(move);
 	if (res.length() == 1)
 	{

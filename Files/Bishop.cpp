@@ -15,12 +15,12 @@ std::string isVaildMove(std::string move, Board gameBoard)
 	//גבולות הלוח אינדיקסים לא חוקיים
 	if (srcCol < 0 || srcCol > 7 || srcRow < 0 || srcRow > 7 || dstCol < 0 || dstCol > 7 || dstRow < 0 || dstRow > 7)
 	{
-		return "5\0";
+		return "5";
 	}
 
 	//משבצת המקור והיעד שוות
 	if (srcCol == dstCol && srcRow == dstRow)
 	{
-		return "7\0";
-
+		return "7";
+	}
 }

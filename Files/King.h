@@ -4,14 +4,12 @@
 
 class King : public Piece
 {
-private:
-	bool firstMove;
-	bool isCheck;
-
 public:
 	King(char type);
 	~King();
-	bool isCheck();
-	bool isFirstMove();
+	bool isCheck() const;
+	bool isFirstMove() const;
 	std::string isVaildMove(std::string move, Board board);
+private:
+	bool _firstMove;
 };
