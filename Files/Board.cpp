@@ -57,7 +57,7 @@ std::string Board::move(std::string move, bool& whiteTurn)
 	{
 		return "3\0";
 	}
-	retCode = _board[startRow][startCol]->isVaildMove(move, this);
+	retCode = _board[startRow][startCol]->isVaildMove(move, *this);
 }
 
 std::array<std::array<Piece*, board_size>, board_size> Board::getBoard() const

@@ -9,8 +9,9 @@ private:
 	bool isCheck;
 
 public:
-	King();
+	King(char type);
 	~King();
 	bool isCheck();
 	bool isFirstMove();
+	std::string isVaildMove(std::string move, Board board);
 };
